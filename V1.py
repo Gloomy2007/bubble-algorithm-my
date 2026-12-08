@@ -3,7 +3,7 @@ import time
 
 start_time = time.perf_counter()
 scores = []
-runs = 5
+runs = 10
 
 for run in range(runs):
     number = []
